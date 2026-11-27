@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SpendWise helps you plan your budget, track expenses and build savings habits.">
+  <title>SpendWise | Track. Control. Save.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="SpendWise home"><span class="brand-icon">▣</span>Spend<span>Wise</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+      <nav id="navMenu">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#features">Features</a><a href="#calculator">Calculator</a><a href="#tips">Tips</a>
+      </nav>
+      <a class="nav-cta" href="#calculator">Get Started</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">↗ Smart Money. Better Life.</span>
+          <h1>Spend<span>Wise</span></h1>
+          <h2>Track. Control. Save.</h2>
+          <p>SpendWise helps you manage your expenses, set budgets, and achieve your financial goals with ease.</p>
+          <div class="hero-actions"><a class="button primary" href="#calculator">▥ Start Tracking</a><a class="button outline" href="#about">ⓘ Learn More</a></div>
+        </div>
+        <div class="hero-art" aria-label="Illustration of savings and financial planning" role="img">
+          <div class="art-card"><div class="pig">🐷</div><div class="coin-stack"><span>🪙</span><span>🪙</span><span>🪙</span></div><div class="chalk">Plan<br>Save<br>Grow</div><div class="plant">🌿</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features section" id="features">
+      <div class="container feature-grid">
+        <article class="feature-card"><div class="feature-icon blue">▣</div><h3>Track Expenses</h3><p>Keep record of your daily expenses easily.</p></article>
+        <article class="feature-card"><div class="feature-icon green">◔</div><h3>Set Budgets</h3><p>Plan your spending with smart budgets.</p></article>
+        <article class="feature-card"><div class="feature-icon orange">🐷</div><h3>Save Money</h3><p>Find ways to save and reach your goals.</p></article>
+        <article class="feature-card"><div class="feature-icon purple">↗</div><h3>Grow Your Goals</h3><p>Achieve your dreams with better money habits.</p></article>
+      </div>
+    </section>
+
+    <section class="calculator-section section" id="calculator">
+      <div class="container calculator">
+        <div class="calc-heading"><div class="calc-icon">▦</div><div><h2>Quick Budget Calculator</h2><p>Find out how much you can save!</p></div></div>
+        <form id="budgetForm" class="calc-form">
+          <label>Monthly Income (KSh)<input id="income" type="number" min="0" step="0.01" placeholder="Enter amount" required></label>
+          <label>Monthly Expenses (KSh)<input id="expenses" type="number" min="0" step="0.01" placeholder="Enter amount" required></label>
+          <button class="button calculate" type="submit">▦ Calculate</button>
+        </form>
+        <div class="result" aria-live="polite"><span>Your Potential Savings</span><strong id="savings">KSh 0</strong><small id="resultMessage">Start calculating to see your savings!</small></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-content"><span class="eyebrow">Your money, your plan</span><h2>Make every shilling count.</h2><p>SpendWise is a simple budgeting companion. Use the calculator to understand the difference between what you earn and what you spend, then make a plan for your savings.</p></div>
+    </section>
+
+    <section class="section tips-section" id="tips">
+      <div class="container"><h2>Simple habits for better finances</h2><div class="tips-grid">
+        <article><span>01</span><h3>Record your spending</h3><p>Write down your expenses and review them regularly.</p></article>
+        <article><span>02</span><h3>Plan before spending</h3><p>Set a realistic monthly budget for your needs.</p></article>
+        <article><span>03</span><h3>Save consistently</h3><p>Set aside a small amount whenever you can.</p></article>
+      </div></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><a class="brand footer-brand" href="#home">▣ Spend<span>Wise</span></a><p>Smart Money. Better Life.</p></div>
+      <div><h3>Quick Links</h3><a href="#home">Home</a><a href="#about">About</a><a href="#features">Features</a><a href="#calculator">Calculator</a></div>
+      <div><h3>About SpendWise</h3><p>Your personal finance companion, helping you track expenses, save money, and achieve your financial goals.</p></div>
+      <div><h3>Project Information</h3><p>Built with HTML, CSS and JavaScript.</p><p>Deployment: GitHub + Netlify</p></div>
+    </div>
+    <div class="container copyright">© <span id="year"></span> SpendWise. All rights reserved.</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
